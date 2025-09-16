@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+I'm currently a student exploring open source.
+I'm looking for good open source projects to make my first contribution.
+I welcome any help regarding the contributions.
 <!--
 **hasiniginikunta/hasiniginikunta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
