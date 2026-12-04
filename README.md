@@ -1,7 +1,21 @@
-## Hi there 👋
-I'm currently a student exploring open source.
-I'm looking for good open source projects to make my first contribution.
-I welcome any help regarding the contributions.
+# Hi, I'm Hasini!
+
+CSE student who loves figuring out how things work and turning ideas into code.
+
+- Java is my comfort zone.
+- I enjoy DSA, backend logic, and solving problems.
+- Currently exploring Spring Boot, React, and system design.
+- I like building things, experimenting with tech, and learning along the way.
+
+**Tech I work with**
+
+`Java` `C++` `JavaScript` `React` `Node.js` `MongoDB` `PostgreSQL` `FastAPI` `Git`
+
+**A little more about my journey**
+
+From experimenting with ML algorithms to building APIs and full-stack projects, I'm still figuring out what I can create with code — one project at a time.
+
+*Currently in my build, break, debug, repeat era.* ✨
 <!--
 **hasiniginikunta/hasiniginikunta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
